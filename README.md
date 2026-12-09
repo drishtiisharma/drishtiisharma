@@ -18,11 +18,6 @@ I'm **Drishti**, a Computer Science undergraduate who enjoys building things, ex
 
 I have a growing interest in AI and software engineering, and I like learning by getting hands-on while experimenting with ideas, working on projects, breaking things, and figuring out how to make them better.
 
-```yaml
-Currently exploring  ->  AI, RAG, and backend development
-Working with        ->  Python, FastAPI, APIs, and databases
-Learning by         ->  Building, experimenting, and improving
-```
 
 ## Core Stack
 <div align="center">
